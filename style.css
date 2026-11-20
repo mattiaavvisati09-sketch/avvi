@@ -1,3 +1,7 @@
-body { background-color: powderblue; }
-h1   { color: rgb(123, 255, 0); }
+body { background-color: rgb(1, 14, 15); }
+h1   { color: rgb(89, 0, 255); }
 br   { color: red; }
+h1   {color: rgb(32, 17, 201);text-align: center;}
+body {text-align: center;}
+a    {margin: 70px;}
+P    {color:blue}
