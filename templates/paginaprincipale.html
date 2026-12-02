@@ -1,22 +1,22 @@
 <!DOCTYPE html>
 <html>
-	<head>
-		<meta charset=”utf-8”>
-		<title>J.I PLAYERS</title>
-		<link rel="stylesheet" href="style.css">
-	</head>
-	<body>
-		<h1>J.I PLAYERS</h1>
-	<p>SQUADRE:</p>
-<div class="lista-squadre">
-  <a href="roma.html"><img src="logoroma.webp"></a>
-  <a href="milan.html"><img src="milan.webp"></a>
-  <a href="juventus.html"><img src="juve.svg"></a>
-  <a href="napoli.html"><img src="napoli.webp"></a>
-  <a href="fiorentina.html"><img src="fiorentina.webp"></a>
-  <a href="lazio.html"><img src="lazio.webp"></a>
-  <a href="atalanta.html"><img src="atalanta.webp"></a>
-  <a href="como.html"><img src="como.webp"></a>
-</div>
-	</body>
+    <head>
+        <meta charset="utf-8">
+        <title>J.I PLAYERS</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    </head>
+    <body>
+        <h1>J.I PLAYERS</h1>
+        <p>SQUADRE:</p>
+        <div class="lista-squadre">
+            <a href="/roma"><img src="{{ url_for('static', filename='logoroma.webp') }}"></a>
+            <a href="/milan"><img src="{{ url_for('static', filename='milan.webp') }}"></a>
+            <a href="/juventus"><img src="{{ url_for('static', filename='juve.svg') }}"></a>
+            <a href="/napoli"><img src="{{ url_for('static', filename='napoli.webp') }}"></a>
+            <a href="/fiorentina"><img src="{{ url_for('static', filename='fiorentina.webp') }}"></a>
+            <a href="/lazio"><img src="{{ url_for('static', filename='lazio.webp') }}"></a>
+            <a href="/atalanta"><img src="{{ url_for('static', filename='atalanta.webp') }}"></a>
+            <a href="/como"><img src="{{ url_for('static', filename='como.webp') }}"></a>
+        </div>
+    </body>
 </html>
