@@ -1,0 +1,12 @@
+<<<<<<< HEAD:style.css
+body { background-color: rgb(242, 244, 244); }
+=======
+body { background-color: rgb(196, 31, 81); }
+>>>>>>> 38e3fa7f4cb13160ad8c42da09abb0aec0832a0b:static/style.css
+h1   { color: rgb(89, 0, 255); }
+br   { color: red; }
+h1   {color: rgb(32, 17, 201);text-align: center;}
+body {text-align: center;}
+a    {margin: 70px;}
+P    {color:blue}
+img  {width: 150px;height: 150px;object-fit: contain;margin: 15px;}
