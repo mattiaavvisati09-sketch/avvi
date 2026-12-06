@@ -1,17 +1,53 @@
 <!DOCTYPE html>
 <html>
-	<head>
-		<meta charset=”utf-8”>
-		<title>J.I PLAYERS</title>
-		<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
-	</head>
-	<body> 
-		<br>GIOCATORI:
-			<a href="bartesaghi.html"><img src="{{ url_for('static', filename='bartesaghi.webp') }}"></a>
-            <a href="cisse.html"><img src="{{ url_for('static', filename='cisse.webp') }}"></a>
-            <a href="torriani.html"><img src="{{ url_for('static', filename='torriani.svg') }}"></a>
-            <a href="camarda.html"><img src="{{ url_for('static', filename='camarda.webp') }}"></a>
-            <a href="terracciano.html"><img src="{{ url_for('static', filename='terracciano.webp') }}"></a>
-            <a href="comotto.html"><img src="{{ url_for('static', filename='comotto.webp') }}"></a>
-	</body>
+    <head>
+        <meta charset="utf-8">
+        <title>J.I PLAYERS</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    </head>
+    <body>
+        <h1>GIOCATORI</h1>
+
+        <a href="/bartesaghi">
+            <div class="giocatore">
+                <img src="{{ url_for('static', filename='bartesaghi.webp') }}" alt="Bartesaghi">
+                <p>Bartesaghi</p>
+            </div>
+        </a>
+
+        <a href="/cisse">
+            <div class="giocatore">
+                <img src="{{ url_for('static', filename='cisse.webp') }}" alt="Cisse">
+                <p>Cisse</p>
+            </div>
+        </a>
+
+        <a href="/torriani">
+            <div class="giocatore">
+                <img src="{{ url_for('static', filename='torriani.webp') }}" alt="Torriani">
+                <p>Torriani</p>
+            </div>
+        </a>
+
+        <a href="/camarda">
+            <div class="giocatore">
+                <img src="{{ url_for('static', filename='camarda.webp') }}" alt="Camarda">
+                <p>Camarda</p>
+            </div>
+        </a>
+
+        <a href="/terracciano">
+            <div class="giocatore">
+                <img src="{{ url_for('static', filename='terracciano.webp') }}" alt="Terracciano">
+                <p>Terracciano</p>
+            </div>
+        </a>
+
+        <a href="/comotto">
+            <div class="giocatore">
+                <img src="{{ url_for('static', filename='comotto.webp') }}" alt="Comotto">
+                <p>Comotto</p>
+            </div>
+        </a>
+    </body>
 </html>

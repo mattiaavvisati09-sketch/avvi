@@ -1,14 +1,32 @@
 <!DOCTYPE html>
 <html>
-	<head>
-		<meta charset=”utf-8”>
-		<title>J.I PLAYERS</title>
-		<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
-	</head>
-	<body> 
-		<br>GIOCATORI:
-			<a href="bernasconi.html"><img src="{{ url_for('static', filename='bernasconi.webp') }}"></a>
-            <a href="scalvini.html"><img src="{{ url_for('static', filename='scalvini.webp') }}"></a>
-            <a href="pompei.html"><img src="{{ url_for('static', filename='pompei.svg') }}"></a>
-	</body>
+    <head>
+        <meta charset="utf-8">
+        <title>J.I PLAYERS</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    </head>
+    <body>
+        <h1>GIOCATORI</h1>
+
+        <a href="/bernasconi">
+            <div class="giocatore">
+                <img src="{{ url_for('static', filename='bernasconi.webp') }}" alt="Bernasconi">
+                <p>Bernasconi</p>
+            </div>
+        </a>
+
+        <a href="/scalvini">
+            <div class="giocatore">
+                <img src="{{ url_for('static', filename='scalvini.webp') }}" alt="Scalvini">
+                <p>Scalvini</p>
+            </div>
+        </a>
+
+        <a href="/pompei">
+            <div class="giocatore">
+                <img src="{{ url_for('static', filename='pompei.webp') }}" alt="Pompei">
+                <p>Pompei</p>
+            </div>
+        </a>
+    </body>
 </html>

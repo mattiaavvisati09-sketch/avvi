@@ -6,6 +6,10 @@ app = Flask(__name__)
 def pagina_principale():
     return render_template("paginaprincipale.html")
 
+@app.route("/favicon.ico")
+def favicon():
+    return "", 204
+
 @app.route("/<nome_pagina>")
 def mostra_pagina(nome_pagina):
     return render_template(f"{nome_pagina}.html")

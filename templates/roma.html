@@ -1,15 +1,39 @@
 <!DOCTYPE html>
 <html>
-	<head>
-		<meta charset=”utf-8”>
-		<title>J.I PLAYERS</title>
-		<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
-	</head>
-	<body> 
-		<br>GIOCATORI:
-		<br><a href="pisilli.html">pisilli</a>
-		<br><a href="lulli.html">lulli </a>
-		<br><a href="arena.html">arena</a>
-		<br><a href="ghilardi.html">ghilardi </a>
-	</body>
+    <head>
+        <meta charset="utf-8">
+        <title>J.I PLAYERS</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    </head>
+    <body>
+        <h1>GIOCATORI</h1>
+
+        <a href="/pisilli">
+            <div class="giocatore">
+                <img src="{{ url_for('static', filename='pisilli.webp') }}" alt="Pisilli">
+                <p>Pisilli</p>
+            </div>
+        </a>
+
+        <a href="/lulli">
+            <div class="giocatore">
+                <img src="{{ url_for('static', filename='lulli.webp') }}" alt="Lulli">
+                <p>Lulli</p>
+            </div>
+        </a>
+
+        <a href="/arena">
+            <div class="giocatore">
+                <img src="{{ url_for('static', filename='arena.webp') }}" alt="Arena">
+                <p>Arena</p>
+            </div>
+        </a>
+
+        <a href="/ghilardi">
+            <div class="giocatore">
+                <img src="{{ url_for('static', filename='ghilardi.webp') }}" alt="Ghilardi">
+                <p>Ghilardi</p>
+            </div>
+        </a>
+    </body>
 </html>
