@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <h1>GIOCATORI</h1>
+
+    {% for g in squadra.giocatori %}
+    <a href="{{ url_for(g.route) }}">
+        <div class="giocatore">
+            <img src="{{ url_for('static', filename=g.foto) }}" alt="{{ g.cognome }}">
+            <p>{{ g.cognome }}</p>
+        </div>
+    </a>
+    {% endfor %}
+{% endblock %}

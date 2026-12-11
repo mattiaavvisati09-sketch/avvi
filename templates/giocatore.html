@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <img src="{{ url_for('static', filename=giocatore.foto) }}" alt="{{ giocatore.nome }}">
+    <h1>{{ giocatore.nome }}</h1>
+
+    <p>Squadra: {{ squadra.nome }}</p>
+    <p>Età: {{ giocatore.eta }}</p>
+    <p>Presenze: {{ giocatore.presenze }}</p>
+    <p>Gol: {{ giocatore.gol }}</p>
+    <p>Assist: {{ giocatore.assist }}</p>
+
+    <a href="{{ url_for(squadra.route) }}">&larr; Torna alla squadra</a>
+{% endblock %}
