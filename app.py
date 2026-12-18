@@ -8,7 +8,7 @@ SQUADRE = {
         "logo": "logoroma.webp",
         "route": "roma",
         "giocatori": [
-            {"nome": "Niccolò Pisilli", "cognome": "Pisilli", "eta": 22, "presenze": 0, "gol": 0, "assist": 0, "foto": "pisilli.webp", "route": "pisilli"},
+            {"nome": "Pisilli", "cognome": "Pisilli", "eta": 22, "presenze": 0, "gol": 0, "assist": 0, "foto": "pisilli.webp", "route": "pisilli"},
             {"nome": "Lulli", "cognome": "Lulli", "eta": 19, "presenze": 0, "gol": 0, "assist": 0, "foto": "lulli.webp", "route": "lulli"},
             {"nome": "Arena", "cognome": "Arena", "eta": 18, "presenze": 0, "gol": 0, "assist": 0, "foto": "arena.webp", "route": "arena"},
             {"nome": "Ghilardi", "cognome": "Ghilardi", "eta": 21, "presenze": 0, "gol": 0, "assist": 0, "foto": "ghilardi.webp", "route": "ghilardi"},
@@ -19,44 +19,44 @@ SQUADRE = {
         "logo": "milan.webp",
         "route": "milan",
         "giocatori": [
-            # Aggiungi qui i giocatori del Milan con lo stesso formato
+            {"nome": "Comotto", "cognome": "Comotto", "eta": 21, "presenze": 0, "gol": 0, "assist": 0, "foto": "comotto.webp", "route": "comotto"},
         ]
     },
     "juventus": {
         "nome": "Juventus",
         "logo": "juve.svg",
         "route": "juventus",
-        "giocatori": []
+        "giocatori": [{"nome": "Comotto", "cognome": "Comotto", "eta": 21, "presenze": 0, "gol": 0, "assist": 0, "foto": "comotto.webp", "route": "comotto"},]
     },
     "napoli": {
         "nome": "Napoli",
         "logo": "napoli.webp",
         "route": "napoli",
-        "giocatori": []
+        "giocatori": [{"nome": "Comotto", "cognome": "Comotto", "eta": 21, "presenze": 0, "gol": 0, "assist": 0, "foto": "comotto.webp", "route": "comotto"},]
     },
     "fiorentina": {
         "nome": "Fiorentina",
         "logo": "fiorentina.webp",
         "route": "fiorentina",
-        "giocatori": []
+        "giocatori": [{"nome": "Comotto", "cognome": "Comotto", "eta": 21, "presenze": 0, "gol": 0, "assist": 0, "foto": "comotto.webp", "route": "comotto"},]
     },
     "lazio": {
         "nome": "Lazio",
         "logo": "lazio.webp",
         "route": "lazio",
-        "giocatori": []
+        "giocatori": [{"nome": "Comotto", "cognome": "Comotto", "eta": 21, "presenze": 0, "gol": 0, "assist": 0, "foto": "comotto.webp", "route": "comotto"},]
     },
     "atalanta": {
         "nome": "Atalanta",
         "logo": "atalanta.webp",
         "route": "atalanta",
-        "giocatori": []
+        "giocatori": [{"nome": "Comotto", "cognome": "Comotto", "eta": 21, "presenze": 0, "gol": 0, "assist": 0, "foto": "comotto.webp", "route": "comotto"},]
     },
     "como": {
         "nome": "Como",
         "logo": "como.webp",
         "route": "como",
-        "giocatori": []
+        "giocatori": [{"nome": "Comotto", "cognome": "Comotto", "eta": 21, "presenze": 0, "gol": 0, "assist": 0, "foto": "comotto.webp", "route": "comotto"},]
     }
 }
 
@@ -114,6 +114,10 @@ def arena():
 @app.route("/ghilardi")
 def ghilardi():
     return render_template("giocatore.html", giocatore=SQUADRE["roma"]["giocatori"][3], squadra=SQUADRE["roma"])
+
+@app.route("/comotto")
+def comotto():
+    return render_template("giocatore.html", giocatore=SQUADRE["milan"]["giocatori"][0], squadra=SQUADRE["milan"])
 
 if __name__ == "__main__":
     app.run(debug=True)

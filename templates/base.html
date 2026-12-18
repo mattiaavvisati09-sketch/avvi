@@ -1,18 +1,21 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <title>{% block title %}J.I PLAYERS{% endblock %}</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <meta charset="UTF-8">
+  <title>{% block title %}J.I PLAYERS{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
-    {% block content %}
-    {% endblock %}
+  {% block content %}
+  {% endblock %}
+  <div class="serie-a-container">
+    <img src="{{ url_for('static', filename='seriea.webp') }}" alt="Stemma Serie A" class="stemma-serie-a">
+  </div>
 
-    <div class="fascia-sinistra">
-        <div class="verde"></div>
-        <div class="bianca"></div>
-        <div class="rossa"></div>
-    </div>
+  <div class="fascia-sinistra">
+    <div class="verde"></div>
+    <div class="bianca"></div>
+    <div class="rossa"></div>
+  </div>
 </body>
 </html>
